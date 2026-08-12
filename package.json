@@ -1,0 +1,18 @@
+{
+  "name": "job-search-ai-agent",
+  "version": "1.0.0",
+  "description": "AI agent to search recent developer jobs (LinkedIn + other sources) by role and city",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "@google/genai": "^0.3.0",
+    "cors": "^2.8.5"
+  }
+}
